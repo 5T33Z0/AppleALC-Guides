@@ -32,7 +32,7 @@ As of macOS 26 Tahoe beta 2, **AppleALC no longer works** for analog onboard aud
 
 ## New kexts for audio
 
-Thanks to AI-based developments, [new kexts](https://github.com/5T33Z0/AppleALC-Guides/blob/main/Alt_Kexts.md) for handling audio in Hackintosh systems surfaced recently which cover user cases that AppleALC was not designed for, like: routing audio of digital mics of Intel and AMD systems or amps with DSP chips.
+Thanks to AI-based developments, [new kexts](https://github.com/5T33Z0/AppleALC-Guides/blob/main/Alt_Kexts.md) for handling audio in Hackintosh systems surfaced recently which cover use cases that AppleALC was not designed for, like: routing audio of digital mics of Intel and AMD systems or amps with DSP chips.
 
 ## Credits and Resources
 &rarr; see respective sections for details.
