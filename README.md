@@ -30,5 +30,9 @@ As of macOS 26 Tahoe beta 2, **AppleALC no longer works** for analog onboard aud
 - [**SimpleHDA.kext**](https://github.com/laobamac/SimpleHDA) – restores AppleHDA. No Root Patching with OCLP required. Place kext after AppleALC.
 - **OCLP root patching** – reinstates `AppleHDA.kext` and its associated dylib via root volume patches, restoring full AppleALC functionality. Requires lowered SIP and an OCLP-based patcher. See [Audio on macOS Tahoe for Hackintosh systems](https://github.com/5T33Z0/OCLP4Hackintosh/blob/main/docs/Guides/Enable_Features/Audio/Audio_Tahoe.md) for details.
 
+## New kexts for audio
+
+Thanks to AI-based developments, [new kexts](https://github.com/5T33Z0/AppleALC-Guides/blob/main/Alt_Kexts.md) for handling audio in Hackintosh systems surfaced recently which cover user cases that AppleALC was not designed for, like: routing audio of digital mics of Intel and AMD systems or amps with DSP chips.
+
 ## Credits and Resources
 &rarr; see respective sections for details.
